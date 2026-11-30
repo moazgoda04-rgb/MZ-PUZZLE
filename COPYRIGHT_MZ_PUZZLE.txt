@@ -1,0 +1,18 @@
+MZ PUZZLE — COPYRIGHT NOTICE
+
+Copyright (c) 2026 MZ PUZZLE Developer.
+All rights reserved.
+
+MZ PUZZLE, including its original source code, gameplay implementation,
+design, and original assets created for this project, is protected by
+copyright.
+
+This repository and playable version are provided for demonstration
+and evaluation purposes only.
+
+No part of this project may be copied, redistributed, modified, or
+commercially published without prior written permission from the
+copyright holder, except where separately agreed in writing.
+
+This notice does not claim rights over third-party materials used under
+their respective licenses.
